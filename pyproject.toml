@@ -1,0 +1,69 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the BSD-style license found in the
+# LICENSE file in the root directory of this source tree.
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openenv-fashionStoreEnv"
+version = "0.1.0"
+description = "Fashionstoreenv environment for OpenEnv"
+requires-python = ">=3.11"
+dependencies = [
+    # Core OpenEnv runtime (provides FastAPI server + HTTP client types)
+    # install from github
+    # "openenv-core[core] @ git+https://github.com/meta-pytorch/OpenEnv.git",
+    "openenv-core[core]>=0.2.2",
+    # Environment-specific dependencies
+    # Add all dependencies needed for your environment here
+    # Examples:
+    # "numpy>=1.19.0",
+    # "torch>=2.0.0",
+    # "gymnasium>=0.29.0",
+    # "openspiel>=1.0.0",
+    # "smolagents>=1.22.0,<2",
+    "numpy>=1.19.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=4.0.0",
+]
+# Tinker-based RL pipeline (rl/, scripts/launch_rl_runs.py, scripts/collect_sft_traces.py).
+# Install with: `pip install -e .[rl]` (or `uv pip install -e .[rl]`).
+rl = [
+    # Tinker SDK + cookbook helpers (Env, RLDataset, GptOssRenderer, do_group_rollout, ...).
+    "tinker",
+    "tinker-cookbook",
+    # Required by tinker-cookbook to render the OpenAI Harmony tool-call format
+    # that gpt-oss-120b is trained on.
+    "openai-harmony",
+    # OpenAI client + Tinker's OpenAI-compatible sampler (rl/inference_rl.py).
+    "openai>=1.40.0",
+    # Reward / loss / eval curves emitted by rl/train_rl.py and the launcher.
+    "matplotlib>=3.7.0",
+    # Loaded by every CLI under rl/ and scripts/ to read .env at start-up.
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+# Server entry point - enables running via: uv run --project . server
+# or: python -m fashionStoreEnv.server.app
+server = "fashionStoreEnv.server.app:main"
+
+[tool.setuptools]
+include-package-data = true
+packages = ["fashionStoreEnv", "fashionStoreEnv.server", "fashionStoreEnv.scripts", "fashionStoreEnv.rl"]
+package-dir = { "fashionStoreEnv" = ".", "fashionStoreEnv.server" = "server", "fashionStoreEnv.scripts" = "scripts", "fashionStoreEnv.rl" = "rl" }
+
+[tool.setuptools.package-data]
+fashionStoreEnv = [
+    "data/*.csv",
+    "data/*.npz",
+    "social_media/*.json",
+]

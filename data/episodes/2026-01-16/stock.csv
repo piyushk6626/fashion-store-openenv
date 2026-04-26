@@ -1,0 +1,501 @@
+id,product_name,gender,buying_price,date_purchased,selling_price,location,quantity_on_hand
+fedd8fc560670cfba1d75f72a96f48fd,Off White Front Open Soft Acrylic Cardigan,female,2320.0,2026-01-08,2900.0,display,4
+7661b04ccd9f76371fdac97e8554a094,Beige Front Open Soft Acrylic Cardigan,female,1180.0,2026-01-07,1475.0,display,5
+e7e738c812a23de74a5f4527c8ba80a7,Nuoflexx Dark Grey Ribbed-Textured Jacket,female,1699.0,2026-01-06,2123.75,display,6
+84a71aa61840ab71d7c47589d6412957,Beige Basic Cardigan,female,1240.0,2026-01-05,1550.0,display,7
+6472886c2017056056f263bb96d1921c,Camel Brown Embroidered Straight Woven Coat,female,5999.0,2026-01-04,7498.75,display,8
+97be570ab2b7b457c3942964d37a95eb,Beige Longline Cardigan,female,1260.0,2026-01-03,1575.0,display,4
+968926ea5deb3ece7b0f61d22f2666a7,Blue Soft Acrylic Cardigan,female,2320.0,2026-01-02,2900.0,display,5
+5db321317af2e8e3f4021d7669988e5f,Pink Winter Women Cardigan (5db32131),female,1240.0,2026-01-01,1550.0,display,6
+c6a685520b8e123c3d6d6de5e952c3b5,Peach Knitted Cardigan,female,2020.0,2025-12-31,2525.0,display,7
+a661561e1f73106063348d3c7afee370,Red Soft Acrylic Cardigan,female,2380.0,2025-12-30,2975.0,display,8
+dd6f32a703ddf82a2f0dd3796655596f,Olive Embroidered Floral Tassel Straight Acrylic Tunic,female,2499.0,2025-12-29,3123.75,display,4
+cf0248278d3b1331fc17a560ca816416,Black Knitted Cardigan (cf024827),female,2320.0,2026-01-08,2900.0,display,5
+05293820d6f918f3eab1b4e57a6c1e0a,Grey Embroidered Straight Acrylic Tunic,female,2299.0,2026-01-07,2873.75,display,6
+c109b1284d8bc9e2a3e7e99b0e8a876c,Blue Solid Thread Work Acrylic Straight Tunic,female,1320.0,2026-01-06,1650.0,display,7
+45eb7a2be9afcfe5439dddaef686ce9e,Nuoflexx Cream Contrast Collared Cotton T-Shirt,female,799.0,2026-01-05,998.75,display,8
+4fd3df8187bb7754cdf3c712bbe34566,Beige Circular Flared Cardigan,female,2320.0,2026-01-04,2900.0,display,4
+caeb9564643b8c99439bda2585290683,Blue Reversible Cardigan,female,2500.0,2026-01-03,3125.0,display,5
+c16dc74102677e6cb386110709b01839,Black Reversible Front Open Jacket In White Print,female,2400.0,2026-01-02,3000.0,display,6
+154493eb25458929980fbd06fcb84523,Classic Club Grey Sweatshirt,female,1499.0,2026-01-01,1873.75,display,7
+259e5ef557dbb2465fa45c4eacb73953,Pink Winter Women Cardigan (259e5ef5),female,1340.0,2025-12-31,1675.0,display,8
+ab4bf7d559f70314391f0e51664a5b24,Pebble Bay Crop Zipper Jacket,female,899.0,2025-12-30,1123.75,display,4
+7e0f702d1a22d7b55d71e46067d4a8d4,LOV Black Striped Top,female,1299.0,2025-12-29,1623.75,display,5
+5feec5c469b67f91ebc8a72bd79a40d3,Blue Cotton Yarn Dyed Western Jacket (5feec5c4),female,1520.0,2026-01-08,1900.0,display,6
+0ec61adf7e5b2491c4aa1d6f533f868b,Navy Reversible Cardigan (0ec61adf),female,2500.0,2026-01-07,3125.0,display,7
+c5f44e543be0db8962a09c213c46fbaa,Red Basic Cardigan,female,1320.0,2026-01-06,1650.0,display,8
+20d098f8c05fe391e21cbf645f1c5a13,Beige Solid Rayon Winter Trench Jacket,female,3599.0,2026-01-05,4498.75,display,4
+c4fd2dfb37bd6dada88500a36fea7c44,Black Knitted Cardigan (c4fd2dfb),female,2560.0,2026-01-04,3200.0,display,5
+7ee86ef706f89022faab09bc04cf260c,Green Printed Modal Straight Top,female,1699.0,2026-01-03,2123.75,display,6
+9b5e237bbd05e8875bc7a99ea592a8b1,Green Winter Women Cardigan,female,1160.0,2026-01-02,1450.0,display,7
+481153afcb08a6e490717fcd0ab4b11f,Wardrobe Dark Brown Buckle-Detailed Top,female,1299.0,2026-01-01,1623.75,display,8
+857aa7b7112156ae5a88ff734140832b,Olive Solid Embroidered Straight Coat,female,5999.0,2025-12-31,7498.75,display,4
+5c8db84605be3df83de6a18440aef510,Ecru Western Lace Embroidered Jacket,female,1480.0,2025-12-30,1850.0,display,5
+4688b63bca2b56e0a6c68f02cebce624,Grey Basic Cardigan,female,1180.0,2025-12-29,1475.0,display,6
+1e047873e8f24692abfdb89d42e03fb0,Ecru Stripe Print Western Top In Collared-V Neck,female,880.0,2026-01-08,1100.0,display,7
+088a966bc5653b5d3c0555bd56c48a40,"Biege Checker Top, Jacket And Pants Set",female,2100.0,2026-01-07,2625.0,display,8
+0f5fc1d32459207b4e97f5ac8763f269,Donald Sk8 Polo Oversized Shirt (0f5fc1d3),female,1099.0,2026-01-06,1373.75,display,4
+fede37148dbcb277f490dbffc2f6b8cb,Mustard Longline Cardigan (fede3714),female,1220.0,2026-01-05,1525.0,display,5
+42a9270e72e8fecf6461e0a6378b780a,Nuoflexx Olive Pipeline-Detailed Hooded Jacket,female,1299.0,2026-01-04,1623.75,display,6
+6eb7786df91b734199566780c1fdb017,Nuoflexx Off-White Textured T-Shirt (6eb7786d),female,599.0,2026-01-03,748.75,display,7
+1aeeb488f0c1654ba773871444e8711b,Pink Mandarin Collar Western Straight Top,female,980.0,2026-01-02,1225.0,display,8
+b527167f5229d3e20bfe9f7fc6086bf5,Blue Basic Cardigan,female,1340.0,2026-01-01,1675.0,display,4
+78405bfb863227671e82d3d6fb3eac7f,Grey Yarn Dyed Jacket,female,1620.0,2025-12-31,2025.0,display,5
+c35d32077864248357252603c627bb37,Gia Beige Solid Shirt,female,1499.0,2025-12-30,1873.75,display,6
+d1701a104e702a9d9ca7be562113bca0,LOV Dark Brown Coat with Belt,female,2999.0,2025-12-29,3748.75,display,7
+e10ed826c4b1b5a99ef0a83b8196dbf7,Bombay Paisley Black Cotton Tiered Dress with Jacket,female,1999.0,2026-01-08,2498.75,display,8
+e9b75bbc60cf2fc9676588e61ca460b8,Wine Cardigan With Attached Scarf,female,2280.0,2026-01-07,2850.0,display,4
+f9fac4f63f52aef9b76bc3ec62d315b1,Jingle Paws Sweatshirt (f9fac4f6),female,1299.0,2026-01-06,1623.75,display,5
+676034aa5b03493aa5daecea85f70c74,Black Ribbed Cardigan,female,2040.0,2026-01-05,2550.0,display,6
+0a5f5746760eff624b95203ed4be81a7,Wardrobe Grey Layered Ribbed Cotton Blouse,female,1499.0,2026-01-04,1873.75,display,7
+2de98eedc78daa3c4e236322ef25ec8d,Fadeout Olive Crop Zipper Jacket,female,1599.0,2026-01-03,1998.75,display,8
+2d0d4963ab45a1dae6c32dfed112578a,Gia Beige Striped Shirt,female,1299.0,2025-12-23,1623.75,hanger,4
+5743639101a31e80fa0fe050169d06c9,Lilac kurta With Printed Yoke,female,880.0,2025-12-22,1100.0,hanger,5
+90a7c38ce42efa8f164b712a5e73c788,Green Lace Inserted Straight Pants,female,900.0,2025-12-21,1125.0,hanger,6
+ead798646bed5c2c42c4c8861eb1bada,Off-White Dabu Block Printed Kurta In Cotton Voile,female,1720.0,2025-12-20,2150.0,hanger,7
+3a4b5b5060cf752952b40668f88f7137,Light Pink Printed kurta,female,680.0,2025-12-19,850.0,hanger,8
+665fa4f161f9981b873c9ca53feb23f4,Black And White Half Placket Cotton Flax Kurta Combo (665fa4f1),female,2240.0,2025-12-29,2800.0,hanger,4
+c09d7b2d5c6aac0f194ebbf1007c7e0f,Ecru Floral Printed Straight kurta Set,female,2440.0,2025-12-28,3050.0,hanger,5
+d843f139b75ea5bce743a56b57a96f1d,Black Solid Metallic Embroidery Flared Kurta & Straight pant with Dupatta Set,female,5400.0,2025-12-27,6750.0,hanger,6
+442ef3cc5fc4bc03134e584d3c15e5c3,Blue Floral Printed A-Line Top,female,1260.0,2025-12-26,1575.0,hanger,7
+a32405a163b1f4571c84d35f6a817ec6,Skater Skirt,female,899.0,2025-12-25,1123.75,hanger,8
+bea917dc732e38bc09eb8ac5e4ef625a,Women's Dusty Saffron Ethnic Embroidered Yoga Sleeveless Kurta With Straight Pants,female,1660.0,2025-12-24,2075.0,hanger,4
+c8176af26b25d68ac0c6a847806d8a52,Light Grey Haze Joggers,female,1199.0,2025-12-23,1498.75,hanger,5
+199a0a37841998e6805b20c0c718dfbe,Gia White Lace-Insert Detailed Shirt,female,1499.0,2025-12-22,1873.75,hanger,6
+251e8611618706282a4011bdfea1e71e,Ecru Floral Printed Shirt,female,760.0,2025-12-21,950.0,hanger,7
+54a167a495d4f0a3c3a1e70e8c8f375d,Crown Jewel Glitter Printed Rayon Parallel Pants,female,920.0,2025-12-20,1150.0,hanger,8
+c4f907ca377dca6b3d75ce9abbdacea7,Grey Trousers (c4f907ca),female,660.0,2025-12-19,825.0,hanger,4
+0a2303fdf9a6477de35ba5217db9cc3c,Gold Solid Straight Fit Woven Pants With Elasticated Back,female,1100.0,2025-12-29,1375.0,hanger,5
+413005e3714a516006f7f6a4b78909bd,LOV Beige Lace Detailed Cotton-Linen Blend Blouse,female,1299.0,2025-12-28,1623.75,hanger,6
+5978d382205c83a1bf7fa95b976b423f,Soft Multi-Coloured Paisley Printed Panelled Dress,female,1540.0,2025-12-27,1925.0,hanger,7
+9d33bbecc4d41f1423fdc161340cc837,Pink Woven Silk Blend Siblings Set For Dogs (9d33bbec),female,1119.0,2025-12-26,1398.75,hanger,8
+01de589b67fb4f3a1befc385bd6103fe,Deep Red Embroidered Dress,female,1160.0,2025-12-25,1450.0,hanger,4
+2ada9922a3ac047af01a23bc96a12a20,Blue Rayon Flared Kurta and Slim Pant Set,female,2998.0,2025-12-24,3747.5,hanger,5
+45b47cf8dfea6ab86d9aa8a5b0b184d7,Black Solid Slim Pants (45b47cf8),female,780.0,2025-12-23,975.0,hanger,6
+5f230185c8e962851f67864692dcf1c0,Utsa Red Printed A-Line Kurta (5f230185),female,1499.0,2025-12-22,1873.75,hanger,7
+c26544d0d790b16f319315f6eb598e8a,Scarlet Red Double Pleated Korean Pants,female,2099.0,2025-12-21,2623.75,hanger,8
+d06c9011008150910641339c02d7d960,Ecru Embroidered Rayon Parallel Pants With Pleats. (d06c9011),female,920.0,2025-12-20,1150.0,hanger,4
+22f0415426276f746de536155c1b6457,Brown Geometric Print Sequined A-Line Modal Satin Kurta,female,4999.0,2025-12-19,6248.75,hanger,5
+3d0a4841a4c4fb343a05f12a4406a963,Light Orange Floral Print kurta Set,female,1760.0,2025-12-29,2200.0,hanger,6
+592ca1b21ef91da04e8c6338f017119d,White Floral Printed Cotton Shirt Dress,female,1560.0,2025-12-28,1950.0,hanger,7
+b3dd66e7c05377e447b697dbb30888d8,Utsa Black Solid Cotton Pants,female,1299.0,2025-12-27,1623.75,hanger,8
+dbebe6a936e9a4d2f319007953745ac5,Off-White Bold Floral Printed Pure Cotton Straight Kurta and Pants Co-ord Set,female,3500.0,2025-12-26,4375.0,hanger,4
+b37d89b55017be1b7bf95eb5f7581adc,Black Floral Embroidered Women Shirt,female,1220.0,2025-12-25,1525.0,hanger,5
+c31c9f8a8bcfedb289d321c4466a5052,tokidoki Shake Sweatshirt,female,799.0,2025-12-24,998.75,hanger,6
+d2cecdf70d603b7ba67e48f0f4a0b207,Silver Jacquard Slim Pants (d2cecdf7),female,940.0,2025-12-23,1175.0,hanger,7
+f587778a4489772bf273b498ca96028b,Gia Cream Floral Printed Cotton Shirt,female,1499.0,2025-12-22,1873.75,hanger,8
+2bed04e6b02b54a61a342dde9d1ad47e,White Floral Printed Lace Straight Kota Kurta (2bed04e6),female,1520.0,2025-12-21,1900.0,hanger,4
+6a83f2d307e38d3bdf9056118e42d883,Berry Melody String Tie Up Top,female,299.0,2025-12-20,373.75,hanger,5
+bdada74b17a3ad68068212f0b0d6a3b3,Red Full Sleeves Mesh Crop Top,female,449.0,2025-12-19,561.25,hanger,6
+e66f57d80fb050dffa5585eb40e3bcac,"Grey Floral Printed Kota Flared Kurta, Straight Pant And Dupatta Set",female,4380.0,2025-12-29,5475.0,hanger,7
+e74246d89d52420b5984ce4b7687734a,White and Blue Abstract Printed Mandarin Collar Straight Kurta,female,1060.0,2025-12-28,1325.0,hanger,8
+edc0de39104eb5d0f7a32aff0568e9b8,Gia Indigo High-Rise Cotton Pants,female,1699.0,2025-12-27,2123.75,hanger,4
+42893c2e875b1e71b64f356532308dc7,White Fitted Pants (42893c2e),female,1099.0,2025-12-26,1373.75,hanger,5
+733f73a58c7ca241345f6296f013408b,Rustic Red Denim Jacket,female,2099.0,2025-12-25,2623.75,hanger,6
+c3d89ee44b71b2f51863efe4b28cd978,LOV Off-White Striped Linen-Blend A-Line Dress,female,1999.0,2025-12-24,2498.75,hanger,7
+f11e9f67be9991a292152107053e6289,Utsa Magenta Floral Design A-Line Dress,female,1299.0,2025-12-23,1623.75,hanger,8
+2b6fef9d59eca727a94896e4d2f05ea5,Nuon Grey Washed Straight-Fit High-Rise Jeans,female,999.0,2025-12-22,1248.75,hanger,4
+9dbe5b7e547b6f064fe0a34150a0de34,Utsa Red Striped Cotton Straight Kurta,female,699.0,2025-12-21,873.75,hanger,5
+cf14082f16024b41667f7da45ceb7d2a,White Thread Embroidered Straight Pure Cotton Ethnic Lacetop (cf14082f),female,1420.0,2025-12-20,1775.0,hanger,6
+08c0bd24f2ac6f4a84542ac0646bf75c,Ecru And Brown Stripe Print Dress With Crochet Belt,female,1180.0,2025-12-19,1475.0,hanger,7
+79a67f55cbd9c2cc43b73715de07762d,Westside Accessories Tan Triangle Buckle Belt (79a67f55),female,399.0,2025-12-29,498.75,hanger,8
+7adec7850fd7b2bc57b917c92c2b095f,Softserve Black Polo,female,699.0,2025-12-28,873.75,hanger,4
+e924cb29fe742cb930b6bd72d867f1bf,Nuon White Text Design Cotton-Blend T-Shirt,female,599.0,2025-12-27,748.75,hanger,5
+34edb40031acffcd234fcfb207fc36af,Nuon Grey Faded Denim Bodycon Dress,female,1299.0,2025-12-26,1623.75,hanger,6
+5bc3e578dba3d683e54db8ed4fe6ff17,White And Blue Printed V-Neck kurta,female,1200.0,2025-12-25,1500.0,hanger,7
+65359530e51c61aad55dd35824239d5e,Purple Printed Straight kurta (65359530),female,560.0,2025-12-24,700.0,hanger,8
+6a1ceedba2140b099c0c4ad40e57bcb5,PlayBoy HD Print Oversized T-shirt,female,599.0,2025-12-23,748.75,hanger,4
+87f06d1bb49fbca92fd74bec74ab6726,Utsa Red Floral Straight Cotton Kurta,female,699.0,2025-12-22,873.75,hanger,5
+be68d21a3f37900c9dcb0168b15fc918,Gia Black Solid A-Line Dress,female,1299.0,2025-12-21,1623.75,hanger,6
+d4b8cdd016f1f2f46ebf85141b6f36a8,Bombay Paisley Off-White High-Rise Cotton Tiered Skirt,female,999.0,2025-12-20,1248.75,hanger,7
+42248c0573df8fcf5e462d23b2f94760,Ecru Solid Embroidered Hem Straight Pants (42248c05),female,1299.0,2025-12-19,1623.75,hanger,8
+61b1d29b6f5e77e0e8e348b723c992ca,Wardrobe White Stripe Printed Bodycon Dress,female,1699.0,2025-12-29,2123.75,hanger,4
+6e37fcbaa0c8a8d7acb631ab6ca29ba8,Zuba Light Beige Floral Printed A-Line Kurta,female,2499.0,2025-12-28,3123.75,hanger,5
+9bb75700b2e7ef2b1b2154de2698d818,Nuon White Floral Applique Top,female,799.0,2025-12-27,998.75,hanger,6
+be7fc01776bdc0394a22519d5f5b7825,Red Crop Tube Top,female,199.0,2025-12-26,248.75,hanger,7
+e20dcc46243b0febd1441487fe2ae337,Denim Blue A-Line kurta (e20dcc46),female,1040.0,2025-12-25,1300.0,hanger,8
+b35e3d271d2f7f70c5f577a9dd6de90a,Red Claret Adjustable Korean Pants,female,2099.0,2025-12-24,2623.75,hanger,4
+b4a43c537e243197f763058f6d54d952,Baby Pink Cargo Joggers,female,2099.0,2025-12-23,2623.75,hanger,5
+16792dde368823bdbc818b3c9dec610c,Utsa Off-White Foliage Design A-Line Kurta,female,1299.0,2025-12-22,1623.75,hanger,6
+45077022577c3aeb039c3fb7aaea782d,Black Double Pleated Women's Straight Korean Pants (45077022),female,2099.0,2025-12-21,2623.75,hanger,7
+5f22069a409edf306ce35c4c7bf1995b,White Halterneck Top,female,999.0,2025-12-20,1248.75,hanger,8
+60ac376e0b493177b7c79a4e3b6b63fb,Red Floral Printed Sleeveless A-line Kurta and Flared Pants Co-ord Set,female,3500.0,2025-12-19,4375.0,hanger,4
+87394932bc03bcd6b355907fa3ff2c90,Zuba Beige Solid Pants (87394932),female,1299.0,2025-12-29,1623.75,hanger,5
+9fffb9336e5f76d2aa205adea9b19bbd,Green Paisley Print Play Pure Cotton Straight Kurta and Straight Pants Co-ord Set,female,1600.0,2025-12-28,2000.0,hanger,6
+a40a554f3494a51740b84236bbe33bed,Nami Grey Curve Tie-up Korean Pants,female,2099.0,2025-12-27,2623.75,hanger,7
+b57706ac5278b5f661f9b4097ea9d914,Gia Black Text Printed Cotton T-Shirt,female,799.0,2025-12-26,998.75,hanger,8
+d989331cdc26fab0977c8cbb35655c39,Apricot Orange Flared kurta (d989331c),female,1140.0,2025-12-25,1425.0,hanger,4
+00f47346973277647d86d0107b25ff0a,Bombay Paisley Pink Floral Cotton A-Line Dress (00f47346),female,1299.0,2025-12-24,1623.75,hanger,5
+c3cc67f383d2f9bc808e2752051dd795,Red Floral Print Lace A-Line Chiffon Kurta,female,1680.0,2025-12-23,2100.0,hanger,6
+29f2dd0842e486f48b8639a88cf08c5a,Gia Blue Knit-Textured Sweater,female,999.0,2025-12-22,1248.75,hanger,7
+6d12b0a67909a4e8c0abc4d4eaa1b144,Pastel Pink Thread Embroidered Swiss Dot Ethnic Top,female,1100.0,2025-12-21,1375.0,hanger,8
+71d45026dcdc3fa90d008109a421dc96,Pink Embroidered Western Peplum Top,female,1060.0,2025-12-20,1325.0,hanger,4
+a8a2fd8af94e701e749eb6349bf2d937,Honeycomb Yellow Printed Parallel Pants (a8a2fd8a),female,880.0,2025-12-19,1100.0,hanger,5
+74571ae1b2f0d33b89969ff9e39c2df0,Utsa Blue Printed Tunic,female,799.0,2025-12-29,998.75,hanger,6
+7d859672234545343a0c31c98a6bdcf4,Brown Floral Printed Lace Modal  A-line Kurta Set,female,2999.0,2025-12-28,3748.75,hanger,7
+b8610a37224a326338072b96c2f0168b,Multi-Coloured Abstract Printed Sleeveless Dress,female,2100.0,2025-12-27,2625.0,hanger,8
+e56058dfb3135701688913e1d2e3dd49,Utsa Red Floral Cotton-Blend A-Line Kurta,female,1299.0,2025-12-26,1623.75,hanger,4
+3ec46e16c176860bde2c1abde2588433,Black Embroidered A-Line Kurta,female,1320.0,2025-12-25,1650.0,hanger,5
+dd9a4e18ecd434da3f9c00248538f65e,Deep Blue Utility Shorts,female,399.0,2025-12-24,498.75,hanger,6
+e4a12a712a23e3ebca14ad705018346b,Blue Geometric Thread Work Flared Cotton Top,female,2599.0,2025-12-23,3248.75,hanger,7
+0082a422613092f5ba12da5406ce1e14,Rust Brown Solid Western Midi Dress with Embroidery on Sleeves,female,1425.0,2025-12-22,1781.25,hanger,8
+3bf3b288763af9b13b887c6fa8e0905f,White Floral & Leaf Printed Textured Pure Cotton Straight Kurta,female,940.0,2025-12-21,1175.0,hanger,4
+6baa5ef9c0380a0bd1e030654afa0aad,Diza Blue Abstract Printed A-Line Kurta,female,1299.0,2025-12-20,1623.75,hanger,5
+38fb78000ba2d38001f193b34399157d,Flexline Joggers (38fb7800),female,1399.0,2025-12-19,1748.75,hanger,6
+55376fbcdd41e0405bb07616625c31ea,Blue Women's Cargo Bodycon Skirt,female,2099.0,2025-12-29,2623.75,hanger,7
+79f6c611d323c2800f5cfe35adfa9ffe,Brown Solid Embroidered Straight Cotton Pant,female,2499.0,2025-12-28,3123.75,hanger,8
+85f514460c19854935b230d90363af16,Bombay Paisley Off-White Cotton-Blend Waistcoat,female,999.0,2025-12-27,1248.75,hanger,4
+8eced258942e5d10959e92d953fd4c38,LUNA BLU Beige Embroidered Loafers,female,1699.0,2025-12-26,2123.75,hanger,5
+b6a2327e322bd5754ef412bc855c061c,Ecru Chanderi Jacquard Drape (b6a2327e),female,2999.0,2025-12-25,3748.75,hanger,6
+e62d19df824ce44a923ccb5316dba236,LOV Maroon Checks Cowl Neck A-Line Dress-Online Exclusive,female,1999.0,2025-12-24,2498.75,hanger,7
+3c49eff4798a0c795593c589827dbfcb,Yellow Solid Straight Fit Woven Pants With Elasticated Back,female,1120.0,2025-12-23,1400.0,hanger,8
+38d3fa6e2407c9cfab12da83d7ee6629,Vark Peach Floral Embroidered Co-ord Set,female,1999.0,2025-12-22,2498.75,hanger,4
+453a7e9930510c2b4b6fc1e4997642cc,Light Pink Lace Slim Pants,female,880.0,2025-12-21,1100.0,hanger,5
+5412ad8f58e9f136e6297a2ded99d0e8,Soft Ash Hello Kitty Top,female,599.0,2025-12-20,748.75,hanger,6
+ac9c54cbb30cf8fac90293be30540931,Noun Red Ribbed Lace-Up Crop Top,female,799.0,2025-12-19,998.75,hanger,7
+c4eee25599b708756fc76a05d06b943b,Women Black Slim Pants,female,1099.0,2025-12-29,1373.75,hanger,8
+f1809809a1fa4bad207d94babcd5feee,LOV White Heart Design Shirt,female,1499.0,2025-12-28,1873.75,hanger,4
+26815482acaa55f5a2f5f4252e15975d,Multiciloured Striped Printed Straight-fit Knit Pants with Drawstring,female,660.0,2025-12-27,825.0,hanger,5
+6a2911de5a73afb9e7e626568aa42dc2,Gia Brown Stripe Shirt Dress,female,1499.0,2025-12-26,1873.75,hanger,6
+8222b09863405d48313a0585bcad85b3,Ecru Placement Floral Printed Summer Plus Size kurta,female,940.0,2025-12-25,1175.0,hanger,7
+d2cb0455f175d33ded825138478689a0,Knockout Knee Distressed Curve Wide Leg Jeans,female,2099.0,2025-12-24,2623.75,hanger,8
+0feb3fb93e1dbb30a0bb496a722c502d,White Solid Straight Fit Cotton Pants With Front Pockets,female,880.0,2025-12-23,1100.0,hanger,4
+1f6558408832c210cbabe5e44d69d894,Blue Mock Layered Kurta And Parallel Pants Set,female,1940.0,2025-12-22,2425.0,hanger,5
+5754fdc3ad0f07b65fb9dc3d298f35e4,Nuoflexx Blue Solid High-Rise Pants,female,999.0,2025-12-21,1248.75,hanger,6
+6a33ae6368cf1d2f1446eb7b69dc5c9b,Purple Floral Printed Kurta and Pants Set,female,2100.0,2025-12-20,2625.0,hanger,7
+e44e3e35d64b2fa26dc2b870a2deb217,Nuoflexx Dusty Pink Striped Track Pants,female,1299.0,2025-12-19,1623.75,hanger,8
+4f4275deee9e24c6657a7dd1ab869069,Beige Thread Work Linen Straight Kurta With Scalloped Hemline (4f4275de),female,1700.0,2025-12-29,2125.0,hanger,4
+69fc641043512d6a0dfa8996afc782ae,Seoul White Pleated Women's Straight Korean Pants,female,2099.0,2025-12-28,2623.75,hanger,5
+793e6715d2a92d3a514c2238f0015516,Orange Floral Printed Sequins A-Line Kurta and Parallel Pant Set,female,3220.0,2025-12-27,4025.0,hanger,6
+db1d270163bb20dba0aab34d997e099d,Nuoflexx Black Striped High-Rise Track Pants,female,1299.0,2025-12-26,1623.75,hanger,7
+f0be63cf6b6d9e51dc5ee95f687f963a,Gold Beige Long Straight Denim Skirt,female,2099.0,2025-12-25,2623.75,hanger,8
+2c84f72eb040c8d6397fbed2c8f10392,Utsa Brown Solid Cotton Ethnic Pants,female,799.0,2025-12-24,998.75,hanger,4
+824158f890b9152bff719e9b6c4d505b,Folksong Red Rust Gotta Patti Cotton Silk Blend A-Line Kurta,female,3520.0,2025-12-23,4400.0,hanger,5
+9298cf76f07f76994144eb5cd74a799d,Beige Glitter Printed Kurta And Straight Pants Set,female,1720.0,2025-12-22,2150.0,hanger,6
+a3f39fb2bb0b053d76cb675afa8ca2da,Light Blue Solid Flared Denim Pants With Button Detail,female,2299.0,2025-12-21,2873.75,hanger,7
+273dacd16555ce51df29132fce9b0a7a,Dark Yellow Printed Shirt Dress Set,female,3500.0,2025-12-20,4375.0,hanger,8
+2457a8b686949d15f9f8c1c3a2d8bf34,Coin Grey Women's Straight Cargo Jeans,female,2099.0,2025-12-02,2623.75,hanger,4
+bf5d87b88fdbfa9f9118382bb67ee874,Blue Pintuck Women's Straight Cargo Jeans,female,2099.0,2025-12-12,2623.75,hanger,5
+e801334141c2805e4e455c9f952ad01b,Pink & Black Colourblock Voile Dupatta (e8013341),female,900.0,2025-12-11,1125.0,hanger,6
+16534629cef6a98997ef683b18215b50,White Cotton Midi Dress with Blue Print,female,1380.0,2025-12-10,1725.0,hanger,7
+61321da8f692c424f6189e9baa115da6,Yellow Floral Jacquard kurta (61321da8),female,2180.0,2025-12-09,2725.0,hanger,8
+febcfbe6e5f5f839ebda0c3267d0571a,White Hand Block Buti Print Parallel Pants,female,1460.0,2025-12-08,1825.0,hanger,4
+212ec899a91e0f53ee299d7444ab5aa5,Blue Ajrakh Print kurta in Modal Satin,female,1480.0,2025-12-07,1850.0,hanger,5
+465483bf96b2b04c3301d3e1e310e525,Grey Slim Fit Elasticated Western Pants (465483bf),female,1120.0,2025-12-06,1400.0,hanger,6
+2bc6b0f1e37b8d9663d3e391fd2a3913,Brocade Mustard Blouse,female,4000.0,2025-12-05,5000.0,hanger,7
+5e8ba60b6034725123174ca0b8bd18dc,White Printed Pure Cotton Soft & Breathable Straight Kurta,female,1180.0,2025-12-04,1475.0,hanger,8
+a508b8921f1b0f1a64f726a6b1bc5ce3,Nuoflexx Black Solid High-Rise Pants (a508b892),female,1299.0,2025-12-03,1623.75,hanger,4
+d4b7c9872bb74d4fd3dea75748382d59,Pink Schiffli Western Shirt Dress,female,2340.0,2025-12-02,2925.0,hanger,5
+e7ca782ef427c1e66e9e496f7b0ef2f8,"Sage Green Minimal Embroidered Kurta, Pants And Dupatta Set",female,1740.0,2025-12-12,2175.0,hanger,6
+16281d06d40f3d97bc463a928c9feb08,Bright Red Cut Out Dress,female,2099.0,2025-12-11,2623.75,hanger,7
+ad1d92db68dbfc8876e1aaaf4228c4e1,Blue Embroidered Yoke kurta,female,1680.0,2025-12-10,2100.0,hanger,8
+afb169facc878d2fbcddc281f702fd25,White Straight Pants With Blue Geometric Print (afb169fa),female,780.0,2025-12-09,975.0,hanger,4
+e075c22de80f43031fc84ae2dc2f9da3,Voilet Embroidered A-Line Plus Size kurta,female,1340.0,2025-12-08,1675.0,hanger,5
+f3b7eabd02cb9ec13b9acc847766620f,Dark Pink Festive Plus Size Parallel Pants,female,960.0,2025-12-07,1200.0,hanger,6
+751a8d1a01cc9e58d75340509f3f73ff,Purple Punk Kuromi Full Sleeved Top,female,499.0,2025-12-06,623.75,hanger,7
+cca9e908e77a6a499171c6b90e682dee,Multicoloured Block Printed V-Neck Kurta,female,2120.0,2025-12-05,2650.0,hanger,8
+279efe1867cb76072676e409e4aabbcf,"White Geometric Printed V-Neck Cotton Kurta, Salwar With Dupatta Set",female,3320.0,2025-12-04,4150.0,hanger,4
+550713afe99cb38493ffc6f14f1aa425,Westside Accessories Gold Stone Charm Necklace - Pack of 2,female,299.0,2025-12-03,373.75,hanger,5
+d32e8ff66725152503c4ec973321204f,Hot Pink Sleeveless Angrakha Jumpsuit In Round Neck,female,2120.0,2025-12-02,2650.0,hanger,6
+5c36b3b730804aabbf846cf214c76c10,"Green Printed Chiffon Flared Kurta, Straight Pant and Dupatta Set",female,4380.0,2025-12-12,5475.0,hanger,7
+5d3752c4f69d3c8c2c2dca13bb76cf87,Ecru Graphic Printed kurta (5d3752c4),female,1820.0,2025-12-11,2275.0,hanger,8
+774c70b4b5b19870906538d5ada00bc4,Nuon Light Blue Faded High-Rise Jeans (774c70b4),female,1299.0,2025-12-10,1623.75,hanger,4
+7968661724c7f4ebedb24239d9b644bf,Purple Straight Kurta and Parallel Pant Set,female,3040.0,2025-12-09,3800.0,hanger,5
+a9c96d56d4ef793d599b4f669f4aa41b,Black Solid Embroidered Straight Silk Pant,female,2799.0,2025-12-08,3498.75,hanger,6
+01fc79bb8aad5aa0a6368a7c8fbeb706,Powder Blue Korean Mini Skort,female,2099.0,2025-12-07,2623.75,hanger,7
+44b672eea05439fe6f6825c0647dceaf,Vark Light Blue Floral Embroidered A-Line Ethnic Set,female,3499.0,2025-12-06,4373.75,hanger,8
+77568be9a99bb06137a5850811554a18,Utsa Dusty Blue Floral Printed Cotton Straight Kurta,female,699.0,2025-12-05,873.75,hanger,4
+aec1b16e24c4c146d28a1df3512f79b4,Zuba Brown Floral Printed A-Line Kurta,female,2599.0,2025-12-04,3248.75,hanger,5
+b26c54fef9be25e040718a674e4008b4,Utsa Black Embroidered Cotton-Blend A-Line Kurta,female,1299.0,2025-12-03,1623.75,hanger,6
+c8956f275d48b3d27f77e6e4a8c01243,Indigo Booti Dabu Print kurta,female,1520.0,2025-12-02,1900.0,hanger,7
+d325c6e637e0ad7984b5ccea84a09b8d,White Round neck Cotton Flax Straight Kurta (d325c6e6),female,920.0,2025-12-12,1150.0,hanger,8
+1e883c867cf552bfe2e56743dc657308,Pink Slim Fit Elasticated Western Pants,female,1120.0,2025-12-11,1400.0,hanger,4
+130d720e00ea52a3fc71a58ea11b9730,Navy Blue Embroidered Dress,female,1180.0,2025-12-10,1475.0,hanger,5
+3cf4cd2c003a329e4201f2de15d5e2d7,LOV Dark Brown Floral Design High-Rise Pants,female,1499.0,2025-12-09,1873.75,hanger,6
+5e5faa287e5e0782fa29c2d172608b91,Black Tassel Dupatta (5e5faa28),female,1299.0,2025-12-08,1623.75,hanger,7
+6857ac0c51bfe1f405f525629515dd00,No Cap Light Blue Wide Leg Jeans,female,2099.0,2025-12-07,2623.75,hanger,8
+708c13e8f2285a214e5bc0fc08297cf1,Emerald Cascade Women's Bootcut Jeans,female,2099.0,2025-12-06,2623.75,hanger,4
+c4184bbdb3bddc813635da92dbff510e,Green Embroidered Straight Kurta (c4184bbd),female,2599.0,2025-12-05,3248.75,hanger,5
+06433ebc5194f4a4789d1d2b6693b138,Brown Straight Fit Trouser Pants,female,1760.0,2025-12-04,2200.0,hanger,6
+0e144e68f8d694030764139f10becba3,Blue Crinkle Parallel Pants (0e144e68),female,840.0,2025-12-03,1050.0,hanger,7
+13a010a4db68e9ec3f70d83a88180c74,Nuon Navy Textured Cotton-Blend Top,female,599.0,2025-12-02,748.75,hanger,8
+223367e9e72ad342bc4b6e714b0d1258,Black Zari Embroidered Sheer Straight Kurta and Skirt Set,female,4720.0,2025-12-12,5900.0,hanger,4
+4778114bcb3782c09b1b35fe9a43a7c4,White Solid Mid-Rise Cotton Flax Slim Pants (4778114b),female,1099.0,2025-12-11,1373.75,hanger,5
+bf3165a54a797b1eb2bb71118da866f2,Utsa Black Printed Cotton-Blend Pants,female,799.0,2025-12-10,998.75,hanger,6
+dbee7a05fcb9b2fc6efd404cf1caf265,Off White Embroidered Cotton Flax Straight Kurta and Trousers Co-ord Set,female,4380.0,2025-12-09,5475.0,hanger,7
+ed4fb5d61d6d517df591648dbeaf837b,Purple Embroidered Parallel Pants (ed4fb5d6),female,940.0,2025-12-08,1175.0,hanger,8
+2ee4b3cb484daec2ed228af635289242,Black Solid Slim Fit Woven Pants With Elasticated Waist,female,1280.0,2025-12-07,1600.0,hanger,4
+6cd8983f9866655696625ffbd4eb26df,Pale Beige Knitted Viscose Lycra Churidar (6cd8983f),female,899.0,2025-12-06,1123.75,hanger,5
+7bdb0ec26df3efa7ef1b14869633ba63,White Solid Straight Fit Cotton Trousers With Embroidered Hemline,female,760.0,2025-12-05,950.0,hanger,6
+810d6b2ed0df49228fc254c4dbaf47e3,Gold Solid Straight Fit Cotton Palazzo With Side Pockets,female,500.0,2025-12-04,625.0,hanger,7
+91406194984044aa76d0784f0f50f509,Mickey - World Tour Oversized T-shirt,female,649.0,2025-12-03,811.25,hanger,8
+92a6e4d4416c35e86bdb0fb591e59605,Blue Cotton Flax Solid Slim Pants (92a6e4d4),female,960.0,2025-12-02,1200.0,hanger,4
+a0e6f7df34d31fcdfe1ffdf38650cc97,Blue Floral Printes Summer Shirt Dress,female,1540.0,2025-12-12,1925.0,hanger,5
+bf8cd9c4f7699990c30f42016b386706,Folksong Prune Chikankari Embroidered Viscose A-Line Regular Kurta,female,2340.0,2025-12-11,2925.0,hanger,6
+c193c43937489acada64345ddf49675f,Westside Olive Flap-Detailed Shoulder Bag,female,999.0,2025-12-10,1248.75,hanger,7
+2bda704b8d0cf04070b60a5cb4e44b1b,Utsa Red Printed Pants (2bda704b),female,999.0,2025-12-09,1248.75,hanger,8
+643fcef15bb7237881176e3c14d52127,Vark Beige Solid Anarkali Ethnic Set,female,2599.0,2025-12-08,3248.75,hanger,4
+9fa2eb41a54e3d3ab2c020fac66ea647,Naked Black Mesh Dress,female,2099.0,2025-12-07,2623.75,hanger,5
+a36d8b5c5ceafe64092859d1a4b55225,Ecru Printed Schiffli Skirt,female,1460.0,2025-12-06,1825.0,hanger,6
+ab39f98727f83c467f47fda5c56ea0c3,Nuon Beige High-Rise Cotton-Blend Cargo Pants,female,1299.0,2025-12-05,1623.75,hanger,7
+45bb111b5b9af2d752b4f4a6edc3fdd8,LOV Black Pintuck-Detailed High-Rise Pants,female,1499.0,2025-12-04,1873.75,hanger,8
+6dc6e1f977c606a9d18df63a1945c925,Studiofit Light Pink Text Design Cotton T-Shirt,female,499.0,2025-12-03,623.75,hanger,4
+cfd4655bcfb85544ae03cbd7a56766f9,Women's Rust Co Ords Set (cfd4655b),female,1677.0,2025-12-02,2096.25,hanger,5
+0ab45b8e4b0c64b1100fc19650d6f094,Pink Glitter Printed Embroidered Straight Kurta and Straight Pants Co-ord Set,female,1920.0,2025-12-12,2400.0,hanger,6
+18a58a829094277e9f6370f93418ce8f,Yellow Jacquard Festive Culottes,female,1560.0,2025-12-11,1950.0,hanger,7
+97e5368a5d89fb8dfc433ad57411fb29,Ecru Solid Women Churidar,female,599.0,2025-12-10,748.75,hanger,8
+a024763d583a4b99eb06d1aebc626f34,LOV Dark Blue Washed High-Rise Jeans,female,1499.0,2025-12-09,1873.75,hanger,4
+e66a64d17b58a1e41a66b4be1ca7f386,Westside Accessories Gold Molten Chain Belt,female,599.0,2025-12-08,748.75,hanger,5
+e6e104b70766b559bd6a4bb515214e63,Jet Black Button Down Kurta,female,1340.0,2025-12-07,1675.0,hanger,6
+0a5d646815e2154d9a2b7d64e6728504,Red Thread Embroidered Chanderi Straight Kurta,female,2299.0,2025-12-06,2873.75,hanger,7
+441312abef77bc16bfabe1427d88b3b2,Light Purple Polka Dots Printed Straight Kurta with Parallel Pant Set,female,2000.0,2025-12-05,2500.0,hanger,8
+63d173132c6e0e5c2b866528cbb1cb7e,Blue Mukaish Kurta And Red Flared Skirt (63d17313),female,2500.0,2025-12-04,3125.0,hanger,4
+b37f533cec76be6ba1d90b378d5feaa4,LUNA BLU Black Tassel-Detailed Chunky Loafers,female,1699.0,2025-12-03,2123.75,hanger,5
+bd7c304550a7818299dcf229b512e352,Brown Sporty Straight Fit Pants (bd7c3045),female,1299.0,2025-12-02,1623.75,hanger,6
+c95f34e3f1310f16d35880fe65a2b650,Green Printed Button Down Kurta And Pants Set,female,1380.0,2025-12-12,1725.0,hanger,7
+d918a5caf1bb2ec85613b4366727ceb2,White Printed Festive Skirt (d918a5ca),female,2200.0,2025-12-11,2750.0,hanger,8
+ddd6110ca4ad32f79b04b6437f2e190b,Nuon Blue Checkered Tube Dress with a Scarf,female,1299.0,2025-12-10,1623.75,hanger,4
+eaabe4009fd815e4093fb98930eed4a0,LOV Navy Striped Shirt,female,1499.0,2025-12-09,1873.75,hanger,5
+1567f31d5027fc320444ee28c9efcc8c,Utsa Beige Printed Cotton-Blend Pants,female,1299.0,2025-12-08,1623.75,hanger,6
+5c35e76132e9c694fac74a1b6c80abed,Off-White Yarn-Dyed Festive Tissue Fabric Dupatta (5c35e761),female,640.0,2025-12-07,800.0,hanger,7
+5c7f6e8722cc28fbf3495994c7dda3bc,Grey Printed kurta with Parallel Pants (5c7f6e87),female,1960.0,2025-12-06,2450.0,hanger,8
+736c93f17e42504446b07be4fab147f9,Blue Slim Pants (736c93f1),female,760.0,2025-12-05,950.0,hanger,4
+09f23fda647a7e0f8f4b62ba031e68e7,Green Embroidered Shantun Festive Kurta,female,1180.0,2025-12-04,1475.0,hanger,5
+c57a54f08c0d5c70fd85f60c4557f17a,Bombay Paisley Pink Striped Cotton Pants,female,1299.0,2025-12-03,1623.75,hanger,6
+db21ea99f6d6d436b4ed9417ee432345,Zuba Light Beige Palazzos,female,999.0,2025-12-02,1248.75,hanger,7
+082b507c99853b867e534194426fecb8,"Green A-Line kurta, Slim Pants & Dupatta Set",female,1960.0,2025-12-12,2450.0,hanger,8
+232d930adf1dcc22e31de2aaa52599c6,Blue Solid Slim Pants In Silk Viscose Tussar,female,1380.0,2025-12-11,1725.0,hanger,4
+5c034cfc5ffd978d8c94c23de5883fc6,Nectar Pink Floral Printed Parallel Pants,female,960.0,2025-12-10,1200.0,hanger,5
+911ba3f113122863a864cfe3e9c14c42,Gia Blue High-Rise Denim Jeggings,female,1299.0,2025-12-09,1623.75,hanger,6
+ef5bbb09c10174e91cb373790479db7e,Green Straight kurta With Embroidered Yoke,female,1100.0,2025-12-08,1375.0,hanger,7
+0fcbf53c4a80f4c504c2d8d62d775ea8,Vark Off-White Solid Palazzos,female,1699.0,2025-12-07,2123.75,hanger,8
+2451e0eda431d3618a89cbb80b5cbd32,LUNA BLU Beige Textured Ballerinas,female,999.0,2025-12-06,1248.75,hanger,4
+4dd12fea4a528a586304314b2e9395fe,White Floral Printed Polyester Dupatta (4dd12fea),female,1120.0,2025-12-05,1400.0,hanger,5
+65927390878b665416c8e4e4cec64d69,Blue Floral Printed Sequined Shantung Straight Kurta,female,1220.0,2025-12-04,1525.0,hanger,6
+a571ce7a4125d22ac1fe9bf3f1bffc51,Noun Light Blue High-Rise Straight Fit Jeans,female,1299.0,2025-12-03,1623.75,hanger,7
+e5484ff73ba9071446ce7fdc4c57e3d0,Dark Blue Darted Women's Slouchy Jeans,female,2099.0,2025-12-02,2623.75,hanger,8
+3558d5759436cca639f2b21041a8c804,Purple Zardozi Embroidered kurta,female,1540.0,2025-12-12,1925.0,hanger,4
+6ea8e9bc542953fa0f669abefd883a1a,Mustard Rayon Printed Button Down Kurta (6ea8e9bc),female,1100.0,2025-12-11,1375.0,hanger,5
+9edb1e00e8e728508a0903d65bfdab67,Yellow Kurta With Printed Yoke,female,880.0,2025-12-10,1100.0,hanger,6
+9ef7be76c86ee1fdb9f201e04af8ccd5,Noun Dark Blue Smocked Denim Skirt,female,999.0,2025-12-09,1248.75,hanger,7
+b3b6a5d9e796149a09b21d9d7d562043,Green Cotton Floral Printed Kurta (b3b6a5d9),female,940.0,2025-12-08,1175.0,hanger,8
+eb692390b973678518daac46f4267113,Utsa Black Printed Pants,female,999.0,2025-12-07,1248.75,hanger,4
+2e5a8c0216e25d1f39aa6cc1f7458337,Lilac Textured Swiss Dot A-Line Kurta With Thread Mesh Embroidered Yoke,female,1100.0,2025-12-06,1375.0,hanger,5
+f060d7db9c5648f1bee7e9615bb80fe5,Gold Solid Culottes (f060d7db),female,1240.0,2025-12-05,1550.0,hanger,6
+1591082c6c9bb0840e4cc2cb823549bf,Green Jacquard Zari Straight Kurta with Sharara and Dupatta,female,7599.0,2025-12-04,9498.75,hanger,7
+7afc089d560343bdceb91829ff6cfcfc,Navy Blue Solid Straight Fit Woven Trousers With Elasticated Waistband,female,660.0,2025-12-03,825.0,hanger,8
+c5a4d45e175dcf85351471d356ca9c74,"Black Floral Printed Kota A-line Kurta, Pants and Dupatta Set",female,4040.0,2025-12-02,5050.0,hanger,4
+ea47ed9e71ef0056bbc98d94448dcea2,Wardrobe White Floral Embroidered T-Shirt (ea47ed9e),female,999.0,2025-12-12,1248.75,hanger,5
+3874082376853d429b60148ecaa2bfa6,Blue & White Printed Layered kurta (38740823),female,1700.0,2025-12-11,2125.0,hanger,6
+3902acd41cec6cc6bcfd94ef35be1f3d,Red Jacquard kurta With Embroidery,female,1640.0,2025-12-10,2050.0,hanger,7
+6e9809036fb1fd569542c655f8432346,Gia Light Blue Washed High-Rise Jeans (6e980903),female,1999.0,2025-12-09,2498.75,hanger,8
+9ddc8fa8d58bac5d6ca1ffd14c2fbd31,"Mustard Solid Printed Silk Organza Straight Kurta, Culotte and Dupatta Set",female,16999.0,2025-12-08,21248.75,hanger,4
+b1343dbf74ecfce82ab3999448ff0884,LOV Dark Grey High-Rise Denim Trousers,female,1499.0,2025-12-07,1873.75,hanger,5
+cc4ae133fa69bff39d1226400836f7cd,Black Women's Straight Jeans,female,2099.0,2025-12-06,2623.75,hanger,6
+120a3798373b50553be4d5eb4f4845f7,Zuba Pink Floral Detailed Palazzos,female,999.0,2025-12-05,1248.75,hanger,7
+a9126e0506c6d95ed734183b07d72114,Ecru Colourful Glitter Floral Print Dupatta (a9126e05),female,680.0,2025-12-04,850.0,hanger,8
+e45758e506daebfd49e85b1c91e8a110,Utsa Rust Solid Cotton Palazzos,female,1299.0,2025-12-03,1623.75,hanger,4
+ee5ade73d5f0aa1da764287c81ce378c,Blue And White Stripe Shirt With Floral Print (ee5ade73),female,1100.0,2025-12-02,1375.0,hanger,5
+2a62f86333e1b3a82eb9ffd9953c9543,Pink Chikankari Cotton Kurta (2a62f863),female,1940.0,2025-12-12,2425.0,hanger,6
+49dcd99b334fdbeaf5cf2197f456a34a,White Mandarin Collar Pure Cotton Straight Kurta With Green & Orange Floral Print,female,720.0,2025-12-11,900.0,hanger,7
+634a1969b7d8ebbf74893748733ef1bf,Blush Pink Mukaish Printed Kurta And Pants Set,female,1425.0,2025-12-10,1781.25,hanger,8
+7d070d6be50903a6518ac35ac24ba89b,Multi-Coloured Striped Chiffon Dupatta (7d070d6b),female,960.0,2025-12-09,1200.0,folded,4
+9f09b5e0ff8c3a49344394401da704ba,Blue Slim Fit Elasticated Western Pants,female,1100.0,2025-12-08,1375.0,folded,5
+277060a89fae1c2a9abcd53e3d278e91,Utsa Dusty Pink Solid Cotton Palazzos,female,1299.0,2025-12-07,1623.75,folded,6
+2bf9f01d8a8e51642112b33486a3fe54,Wardrobe White Bodycon Dress,female,1999.0,2025-12-06,2498.75,folded,7
+5558b4931c36fa1fc2a43f4ffc140eb8,Folksong By W Soft Multicoloured Handblock Print Dress,female,1060.0,2025-12-05,1325.0,folded,8
+b3bc2d2ec5a0983f36836c83ac1a9523,Purple Western Women Top,female,820.0,2025-12-04,1025.0,folded,4
+5f2f17f2fb7bd186ab67afd5abac513a,"Green Floral Printed Lace Pure Cotton Flared Kurta, Straight Pant And Dupatta Set",female,2620.0,2025-12-03,3275.0,folded,5
+87f4852b4975235ff68fc088e03ceb26,Utsa Off-White Solid Cotton-Blend Palazzos (87f4852b),female,799.0,2025-12-02,998.75,folded,6
+b113b12f1b39926a2d7ba641be390dc6,Ecru Gathered Dress with Embroidery,female,1500.0,2025-12-12,1875.0,folded,7
+94193d5882e3ac25dec98ce522576d81,Black Floral Printed Embellished Japanese Satin Straight Kurta (94193d58),female,1320.0,2025-12-11,1650.0,folded,8
+9d831b7f092e543efd9f0a8c42a607b7,LUNA BLU Ivory Lace-Up Textured Sneakers,female,1699.0,2025-12-10,2123.75,folded,4
+b36d11d1e119d257691838dcec6dcb72,Bombay Paisley Blue Floral Cotton-Blend Shirt Dress,female,1299.0,2025-12-09,1623.75,folded,5
+3cdf6de34d3bdf4d253484ca5e9468d7,Westside Accessories Off-White Resin Hoop Earrings (3cdf6de3),female,299.0,2025-12-08,373.75,folded,6
+5e014bb8e25bab2a7cd82955fdb953b6,Utsa Black Boota Foliage Pattern A-Line Kurta,female,999.0,2025-12-07,1248.75,folded,7
+0f61f03e27ba6cbb613a35d5557fd7cf,Blue Cotton Straight Pants With Mirror Hemline,female,820.0,2025-12-06,1025.0,folded,8
+47e91a4034faae1d9961a62cda81d5d8,Bombay Paisley Red Floral Embroidered Cotton Straight Dress,female,1299.0,2025-12-05,1623.75,folded,4
+81d5d830fae9fad183aaef2c7a74deb6,Utsa Red Embroidered Cotton-Blend A-Line Kurta (81d5d830),female,1299.0,2025-12-04,1623.75,folded,5
+d04145a06700838aa75b79b86e56e7e7,Curve Dark Blue Denim Skort,female,2099.0,2025-12-03,2623.75,folded,6
+8eb8a2bbf2d86e7677cc3ecc0d6f1993,Cerulean Blue Mini Denim Skort,female,2099.0,2025-12-02,2623.75,folded,7
+da212bba7450c4c08aca2b750d8ffb55,Nuon Blue Washed High-Rise Flared Jeans (da212bba),female,1299.0,2025-12-12,1623.75,folded,8
+1abcf21c742fbadb622c02d582b72ab6,Green Button Down Printed kurta (1abcf21c),female,960.0,2025-12-11,1200.0,folded,4
+527cb19929700ad54746cb5293a74361,LOV Black Foliage Embroidered Cotton Blouse,female,1499.0,2025-12-10,1873.75,folded,5
+81b7d6753923914e2f92d7e8d5b71bd7,Ecru & Indigo Block Print Shirt Dress Kurta (81b7d675),female,1960.0,2025-12-09,2450.0,folded,6
+8a7a60a7bb8f36de5d6205af82694c4f,Aqua Blue Block Print Top With Gathered Sleeves,female,1380.0,2025-12-08,1725.0,folded,7
+b80d9f6409ba95c246d69630084939a6,Navy Blue Solid Embroidered Slim Pants (b80d9f64),female,1499.0,2025-12-07,1873.75,folded,8
+19227d16368e27797459dbd281a3acb3,Blue Multicolor Printed Angrakha kurta Set,female,2140.0,2025-11-01,2675.0,folded,4
+2bbf866ad652b5c915b11b92cdf61968,Dark Green Kota Dupatta With Gota Border,female,580.0,2025-10-31,725.0,folded,5
+37750ac5530a7be65a12b8ad8ac6ddca,Gold Solid Light Festive Slim Pants (37750ac5),female,1100.0,2025-10-30,1375.0,folded,6
+da93a1bd97a475ff151a4b7b69c83b96,Golden Grainy Georgette Mukaish Dupatta (da93a1bd),female,1120.0,2025-10-29,1400.0,folded,7
+1425162d2fbbc5dc156413093673c574,Iconic White Women's Wide Jeans,female,2099.0,2025-10-28,2623.75,folded,8
+93945beb2c28db78de7db44346593174,Westside Accessories Tan Triangle Buckle Belt (93945beb),female,399.0,2025-11-07,498.75,folded,4
+9eec0b41e8f44c2df4780c959cc42881,Westside Accessories Gold Textured Hoop Earrings (Pack of 3),female,299.0,2025-11-06,373.75,folded,5
+f3e54190ddad2c2913238ffb22c6492a,Pink Mukaish Georgette Dupatta (f3e54190),female,840.0,2025-11-05,1050.0,folded,6
+6e7686f4b9114c00966939e1e56ecef1,Navy Shantung kurta with Embroidery (6e7686f4),female,800.0,2025-11-04,1000.0,folded,7
+31b6ee5ff930decb0539eaea4a281026,LUNA BLU Brown Multi-Strap Heel Sandals,female,1334.0,2025-11-03,1667.5,folded,8
+40cfe5a86eb0432566f60f07bec291e4,Westside Accessories Black Oversized Cateye Sunglasses - Comes with a Pouch and Cleaning Cloth,female,499.0,2025-11-02,623.75,folded,4
+50d1d802c5ae12e113a657af5259c1ad,Westside Black Top Handle Bag,female,999.0,2025-11-01,1248.75,folded,5
+5fb3f721e1b4dfd02d807e7749bd9986,LUNA BLU Ivory Bow Detailed Mary Jane Shoes,female,1299.0,2025-10-31,1623.75,folded,6
+673de33aba72542c12ee10aead0ded51,Mutli-Coloured Printed Kota Dupatta (673de33a),female,760.0,2025-10-30,950.0,folded,7
+e8a05bcacbd93238207fb23905dff368,LUNA BLU Tan Slingback Block Heel Sandals,female,1499.0,2025-10-29,1873.75,folded,8
+fbcf62c3019fd786e60acdb2acf4b056,LUNA BLU Pink Embellished Slides - Exclusive,female,999.0,2025-10-28,1248.75,folded,4
+6bc14de0168e1e6786c4326e197217e8,LUNA BLU Beige Ring-Detailed Slides - Exclusive,female,799.0,2025-11-07,998.75,folded,5
+224549ab3c9082d3ce279a25471ebb46,LUNA BLU Ivory Multi-Strap Buckle-Detailed Sandals,female,999.0,2025-11-06,1248.75,folded,6
+d1d6d28229844eadaf18c699acbe2366,Teal Blue Ajrakh Print kurta,female,1280.0,2025-11-05,1600.0,folded,7
+941d41f142c490b44f766fccc49ff7f8,Curvy Indigo High Rise Skinny Jeans,female,2099.0,2025-11-04,2623.75,folded,8
+1d48cbb8ef9e6852e5b91a453ba158c2,Westside Accessories Gold Textured Half Hoop Earrings,female,299.0,2025-11-03,373.75,folded,4
+991c5dd02313a6cffc38776ee5be0d02,LUNA BLU Beige Buckle-Detailed Slides,female,1299.0,2025-11-02,1623.75,folded,5
+e7be657c58a8ee3a74c17fac0a7e426d,Green Organza Festive Dupatta (e7be657c),female,720.0,2025-11-01,900.0,folded,6
+4196e4bebf32bc015b40c21937a70145,Black Georgette Printed Dupatta,female,740.0,2025-10-31,925.0,folded,7
+9366d529d78e81c952da0c13f2f211e8,LUNA BLU Brown Metallic Toe-Ring Comfort Sandals,female,1699.0,2025-10-30,2123.75,folded,8
+a9157c7d96906a3b9551edac455be9ce,Light Brown Cotton Silk Printed Drape,female,1580.0,2025-10-29,1975.0,folded,4
+bc06e5ff0a793527a22f7e7db333920a,LUNA BLU Taupe Multi-Strap Wedge Sandals,female,1499.0,2025-10-28,1873.75,folded,5
+4538a797f9e08710615d9874bd182b67,LUNA BLU Ivory Pearlescent Mary Jane Shoes - Exclusive,female,999.0,2025-11-07,1248.75,folded,6
+5297a018829e6e80692bfc902105a35b,LUNA BLU Taupe Criss-Cross Suede Leather Sandals,female,1499.0,2025-11-06,1873.75,folded,7
+6970af97cfc51b134e6b15d5367aed18,Westside Accessories Brown Sleek Buckle Belt (6970af97),female,299.0,2025-11-05,373.75,folded,8
+55b04b88f2e97e1e9eac70b0952e7126,Purple Pleated Shantung Salwar (55b04b88),female,1120.0,2025-11-04,1400.0,folded,4
+6445565b1d3f71a7dba283b687fb8ae4,Blue Organza Dupatta With Coin Hangings (6445565b),female,720.0,2025-11-03,900.0,folded,5
+5706570d3a9245b5d064c0f80e0456fc,Bombay Paisley Black Embroidered A-Line Dress,female,1299.0,2025-11-02,1623.75,folded,6
+2f6b1cfbb78fe2e9b1530efb802c7dcc,Utsa Blue Floral Embroidered Denim Palazzos,female,1499.0,2025-11-01,1873.75,folded,7
+316a199d83c90a18f31b0ec767f96319,LUNA BLU Ivory Dual-Strap Heel Sandals,female,1499.0,2025-10-31,1873.75,folded,8
+992414a7c4640eb2a44bd3b91f9e10d5,Sage Green Chikankari Kurta In Cotton Silk,female,4999.0,2025-10-30,6248.75,folded,4
+22c333cc4ef2bca84e9270abb4ebc441,Westside Home Tan Self-Striped Bath Sheet (22c333cc),female,999.0,2025-10-29,1248.75,folded,5
+9ecd5fcaa398a45bf14bf67f8854ecf1,Navy Silver Chiffon Printed Dupatta (9ecd5fca),female,460.0,2025-10-28,575.0,folded,6
+83db67e0e9abbab9f58992dec3680010,Westside Accessories Gold Molten Statement Earrings,female,399.0,2025-11-07,498.75,folded,7
+246c2634fbbd62ce305b3a8d4598834e,Studiowest Hidden Cove Eau De Parfum - 30 ml (246c2634),female,395.0,2025-11-06,493.75,folded,8
+7fc3b4c3ea669e40c5b3f61d571a93af,Printed Shirt - Blue,female,3000.0,2025-11-05,3750.0,folded,4
+4ac27f53a60404a18140a809e3694796,Westside Accessories Gold Floral Stud Earrings - Pack of 2,female,199.0,2025-11-04,248.75,folded,5
+abfefc1ba6c8c2d40dabdca9f61d1b3b,Westside Accessories Gold Bow and Hearts Earrings - Pack of 6,female,399.0,2025-11-03,498.75,folded,6
+bc3f9d6791c7f8b7ae5906e33fbee468,Nuon Black Stud-Detailed High-Rise Bootcut Jeans,female,1299.0,2025-11-02,1623.75,folded,7
+5cee82d71392f8b064d4d71998616ba3,Black Cargo Denim Pants,female,1999.0,2025-11-01,2498.75,folded,8
+20fdda9638132360662191012e388d23,White Printed kurta (20fdda96),female,600.0,2025-10-31,750.0,folded,4
+2495d7be0a14b917e4aa4d82c04872be,Westside Accessories Gold Assorted Hoop Earrings - Pack of 6 (2495d7be),female,399.0,2025-10-30,498.75,folded,5
+3b2b824c26d0cc254074c7a867309f4a,LUNA BLU Dark Brown Buckle-Detailed Slides,female,999.0,2025-10-29,1248.75,folded,6
+7e7919320d0e22a7e7f1eab65892f370,LUNA BLU Brown Criss-Cross Block Heel Sandals,female,1499.0,2025-10-28,1873.75,folded,7
+de067304a46f8984a9704c129546ac87,Studiowest Mocha Spell Eye and Face Palette - 9.6 gm,female,399.0,2025-11-07,498.75,folded,8
+144908eadf0a887e49b6ef9e59e32ba7,Gold Solid Light Festive Plus Size Slim Pants,female,880.0,2025-11-06,1100.0,folded,4
+4f6c80f616fc713244de389777d3a7e0,Gold Sequined Mesh Skirt (4f6c80f6),female,2999.0,2025-11-05,3748.75,folded,5
+4ac4fa16ce6dd2a4d1fe06a7444e9b0c,Utsa Black Solid Cotton Ethnic Pants,female,799.0,2025-11-04,998.75,folded,6
+7dbd15020a22767fc2128231058e58cb,LUNA BLU White Lace-Up Sneakers,female,1699.0,2025-11-03,2123.75,folded,7
+6e73130bec690ef11eae08404241964c,LUNA BLU Ivory Embellished Wedge Heel Sandals,female,1499.0,2025-11-02,1873.75,folded,8
+1d1cb7ffe0d3fa6893f7d5adc433f560,Dark Blue Glitter Printed Insta Saree Dress,female,3160.0,2025-11-01,3950.0,folded,4
+43c20bdf7f9a6a3919f6b66e22de4eaa,Green Solid Chiffon Dupatta With Gotta Border,female,680.0,2025-10-31,850.0,folded,5
+dec7cc725e8c442af4f2b118699a9101,Green Silver Chiffon Printed Dupatta (dec7cc72),female,440.0,2025-10-30,550.0,folded,6
+9e72c0c476e8a7a38fe11a81d88d6bf4,Westside Accessories Gold Molten Open Statement Cuff,female,599.0,2025-10-29,748.75,folded,7
+bbc7ffd916aeb80f4e35412bb3c8c0d3,LUNA BLU Beige Floral-Detailed Vinyl Strap Sandals,female,1999.0,2025-10-28,2498.75,folded,8
+d81a08bf6de5d2420f2b735d782bc738,Black Heavyweight Joggers (d81a08bf),female,1099.0,2025-11-07,1373.75,folded,4
+5e8349576a48feab2f435c02de82e913,Red Short Kurta-Sharara-Dupatta Set,female,4400.0,2025-11-06,5500.0,folded,5
+949d0d71084e4ea4e311ce92c56f92a9,Black Void Ripped Cropped Baggy Jeans,female,2099.0,2025-11-05,2623.75,folded,6
+5748b11e206c7ef39e32e59b1d235db7,Blue Embroidered Kurta And Sharara Set,female,2080.0,2025-11-04,2600.0,folded,7
+fd60bf4a14666b27ef19d3ea5a44e1dd,Stellar Triple Lab Diamond Pendant Necklace,female,8499.0,2025-11-03,10623.75,folded,8
+422a69ffb93b2e464fcbd686856abfe3,Yellow Cotton Silk Lehariya Kurta With Mukaish Embroidery,female,2560.0,2025-11-02,3200.0,folded,4
+1664b6af13a9ecaef8af1510378ffe24,Westside Pink Charms-Detail Shoulder Bag,female,999.0,2025-11-01,1248.75,folded,5
+23d15b6becc2e1e869ce9bf93e4734e1,Light Pink Festive Paisley Print Dupatta (23d15b6b),female,960.0,2025-10-31,1200.0,folded,6
+a7db4882b65763b83d2f5336f294a712,LUNA BLU Burgundy Bow-Detailed Stiletto Heel Sandals,female,1699.0,2025-10-30,2123.75,folded,7
+6067666784b0c3f7eaf3cc1fd32e2759,LUNA BLU Ivory Buckle-Detailed Sandals (60676667),female,1499.0,2025-10-29,1873.75,folded,8
+f3d7e442423980c36af8e02edec94391,LUNA BLU Black Dual-Strap Wedge-Heel Sandals,female,1699.0,2025-10-28,2123.75,folded,4
+1532a071550efa2ba439e4b9f86695a0,Westside Accessories Light Brown Metal Square-Frame Sunglasses - Comes with a Pouch and Cleaning Cloth,female,599.0,2025-11-07,748.75,folded,5
+7949a3e79a974a787e99f553b7299de1,LUNA BLU Ivory Block-Heel Sandals,female,1499.0,2025-11-06,1873.75,folded,6
+2fcb6455b9a550560b5546a2d2a82a5a,Westside Accessories Multicolour Half Hoop Earrings - Pack of 3,female,399.0,2025-11-05,498.75,folded,7
+2755e44fafbf3d9c50dbd1ae93536377,LUNA BLU Ivory Pearlescent Multi-Strap Sandals,female,1499.0,2025-11-04,1873.75,folded,8
+b1074911037d032f27de8183def20094,Utsa Black Floral Embroidered Cotton-Blend Palazzos,female,999.0,2025-11-03,1248.75,folded,4
+5f9ec409121a422956e5e560189b9fa3,Green Embelloshed Predrape Saree Dress,female,4700.0,2025-11-02,5875.0,folded,5
+9ec76d341715e8e3168d0d8aeb041526,Dark Indigo Pintuck Straight Jeans,female,2099.0,2025-11-01,2623.75,folded,6
+9f7c5c18ef8ad3c283b2d580e64663a2,Nuon Navy Stripe Printed Cotton-Blend T-Shirt,female,499.0,2025-10-31,623.75,folded,7
+16130525b90736618cdaa378d2a54936,Westside Accessories Gold Stone and Key Long Earrings,female,199.0,2025-10-30,248.75,folded,8
+1e402e8c1f9ad757742aac06387c3546,Westside Accessories Gold Multi Pearl Rings - Pack of 3,female,399.0,2025-10-29,498.75,folded,4
+a1d1a761d1aa72f8ee60c4f536deaf34,Westside Accessories Gold Tassel Pendant Necklace,female,599.0,2025-10-28,748.75,folded,5
+f22dcd9b02bef28a0e52a980842e727a,Nuon Light Blue Embroidered High-Rise Jeans,female,1499.0,2025-11-07,1873.75,folded,6
+b3b94747a1254a09646d3e4870becf8e,LOV White Floral Embellished Cotton T-Shirt,female,499.0,2025-11-06,623.75,folded,7
+30f576d1dece0c91c561858e1cdef42b,Blue Kots Dupatta With Blue Prints,female,720.0,2025-11-05,900.0,folded,8
+4263a7fb6754cd81e0b3c62273629863,Dogs' Maroon Silk Blend Tuxedo With Attached Shirt (4263a7fb),female,899.0,2025-11-04,1123.75,folded,4
+0fef369ee0e4b0589aea2fcce8ac7afa,Westside Accessories Gold Flower Charm Necklace,female,199.0,2025-11-03,248.75,folded,5
+82e5bf822786ace0d97b339aa79d2ae1,Studiowest Press & Go Goth-Inspired Reusable Press-On Nail Set,female,299.0,2025-11-02,373.75,folded,6
+9699a1e5feeb66b6834de1dead0d12c7,Westside Accessories Silver Star-Ring Metal Belt,female,599.0,2025-11-01,748.75,folded,7
+4822b5cc320190048462fc8ac3c99b76,Westside Accessories Silver Textured Hoop Earrings (Pack of 3),female,299.0,2025-10-31,373.75,folded,8
+a52fbe6138c81af732c6b0db10978949,Westside Home Yellow Floral Embroidered Table Runner (a52fbe61),female,999.0,2025-10-30,1248.75,folded,4
+53af93d30f610fa33b467d5f6dc08dd2,Westside Accessories Black Dual Buckle Belt,female,299.0,2025-10-29,373.75,folded,5
+d86d7090b335bad5f2694d497ed169ea,Studiowest Posh Pout Toffee Fix BR01 Lip Mousse - 4.2  ml,female,399.0,2025-10-28,498.75,folded,6
+591489f8e53fc636fe0cdcbdefc47931,LUNA BLU Gold Interwoven Strap Slides,female,999.0,2025-11-07,1248.75,folded,7
+67976fe198ae541db152d9f1fe7e7e4c,Pink Embroidered Slim Pants (67976fe1),female,820.0,2025-11-06,1025.0,folded,8
+c400e56394a4f9b1a67bbaf02623855e,Bombay Paisley Black Floral Design Cotton Palazzos,female,1299.0,2025-11-05,1623.75,folded,4
+5882610b8269f2c7f2e44bc0be18482d,Westside Accessories Multicolour Resin-Detailed Stud Earrings - Pack of 3,female,1990.0,2025-11-04,2487.5,folded,5
+64b1b748d9067e0192ad191801f9904d,Westside Accessories Gold Statement Ring Set with Pearl Detail - Pack of 3 (64b1b748),female,399.0,2025-11-03,498.75,folded,6
+bd8d45f3a70b5bd26ad5d53261b6812c,LUNA BLU Black Mary Jane Shoes,female,1334.0,2025-11-02,1667.5,folded,7
+3334c40e6e6ea0189c2de4f032bb2859,Midnight Black High Waisted Women's Slim Jeans,female,2099.0,2025-11-01,2623.75,folded,8
+8b0f59f3c86f5ca358c6ba4d69a77931,Olive Green Crinckled Chiffon Dupatta With Mukaish (8b0f59f3),female,780.0,2025-10-31,975.0,folded,4
+e9ca2775799c754c2f56c5625d4047a1,Pink Solid Straight Tussar Silk Pant,female,2299.0,2025-10-30,2873.75,folded,5
+218137a763a20ad02820300d5426095a,LUNA BLU Brown Stud-Detailed Block-Heel Sandals,female,1499.0,2025-10-29,1873.75,folded,6
+59ea022d04321e5b611ed2762db4d98a,LUNA BLU Red Suede Textured Lace-Up Sneakers,female,1999.0,2025-10-28,2498.75,folded,7
+589f395deb44967549fd80350e89d33e,Beige Printed Gathered Sharara (589f395d),female,1340.0,2025-11-07,1675.0,folded,8
+c344b742d3a60a48b953c2d9bc1627b4,LOV Dark Blue High-Rise Bootcut Jeans,female,1699.0,2025-11-06,2123.75,folded,4
+1c568f30fc99abbb16c11f9b1c303a85,Blue Tiered Solid Sharara (1c568f30),female,1660.0,2025-11-05,2075.0,folded,5
+01d9dcc125c0bf12dc2bb7b1b53c08e9,Golden Fitted Pants (01d9dcc1),female,1199.0,2025-11-04,1498.75,folded,6
+27b7f44ca0f861b3a68f4711ee24e4e3,Westside Accessories Multicolour Floral Suede Bag Charm,female,399.0,2025-11-03,498.75,folded,7
+3d928b59bbb3303ac90de271e03dac2d,Studiowest River Smooth Eau De Parfum - 30 ml (3d928b59),female,395.0,2025-11-02,493.75,folded,8
+90d1854b412ec4afda6e23a876e24f82,Studiowest Satin Dream Cheer Lipstick - 4.2 gm,female,199.0,2025-11-01,248.75,folded,4
+f1ff68a7deb08b0d876a3f5e27f73af5,Studiowest Berry Crush Eye and Face Palette - 9.6 gm,female,399.0,2025-10-31,498.75,folded,5
+51eeba352b367af722df34f193c8ff17,Westside Home Tan Travel Pillow (51eeba35),female,699.0,2025-10-30,873.75,folded,6
+b7012cf7524ef68ba175d22642af0d2d,Golden Fitted Pants (b7012cf7),female,1199.0,2025-10-29,1498.75,folded,7
+d1bfcc7656eaee3998dc7f67ef9a0a14,"Studiowest Nail Love Gel Look Top Coat, 9 ml",female,245.0,2025-10-28,306.25,folded,8
+7f9ea1e05e18f4c0c362ce469cee842e,Pink Floral Printed Pre-Stitch Sharara Saree,female,3820.0,2025-11-07,4775.0,folded,4
+eea1fa650975c8d0675ef3b6ea3ca50e,Westside Accessories Dual Toned Disc Statement Earrings,female,399.0,2025-11-06,498.75,folded,5
+0ef6a2c0c0c699ff28a8ec95ab351258,Studiowest Coastal Echo Eau De Parfum - 30 ml (0ef6a2c0),female,395.0,2025-11-05,493.75,folded,6
+a25648d1b56efd53d6238f717d4a01f6,Westside Tan Crescent Sling Bag,female,799.0,2025-11-04,998.75,folded,7
+efa07a76196810876ec946a752a94ba0,White Kots Dupatta With Blue Prints (efa07a76),female,1099.0,2025-11-03,1373.75,folded,8
+fc75d50a39d17e4df2c9ede4d748fd02,LUNA BLU Black Textured Ballerinas,female,999.0,2025-11-02,1248.75,folded,4
+746c1908b769b47c5190708e5b8c5e33,Westside Accessories Dual Tone Textured Bangles - Pack of 10,female,399.0,2025-11-01,498.75,folded,5
+00195669dca9456a8ef7750c2536ee06,Studiowest Cloud Melt Chilli Lip and Cheek Tint - 4.2 gm,female,299.0,2025-10-31,373.75,folded,6
+7545543ecf392207159a3b36534ae6ae,Dark Green Cotton Dobby Textured Shirt In Mandarin Collar,female,1220.0,2025-10-30,1525.0,folded,7
+b2c8609bac34a055c4f16f7359f134bf,"Dark Green Embroidered Festive Kurta, Pant And Dupatta Set",female,6425.0,2025-10-29,8031.25,folded,8
+3f221efcbe9a5f772fc2140c8045614b,Men's Cream Cotton Blend Kurta,male,999.0,2025-09-13,1248.75,folded,4
+46329163b7ab34d0b1938ff45a51d64a,Blue Solid Cotton Flax Straight Pants (46329163),male,940.0,2025-09-23,1175.0,folded,5
+83e315aa084d06c6fd7ce3e7ed7f8588,White Fitted Pants (83e315aa),male,1099.0,2025-09-22,1373.75,folded,6
+15ae07886696d3a1e9cf5de88ea64b46,SOLEPLAY White Lace-Up Sneakers,male,1699.0,2025-09-21,2123.75,folded,7
+b3e8a10bd85523313cfb13d8a317715c,WES Casuals Beige Relaxed-Fit Mid-Rise Cotton-Blend Trousers (b3e8a10b),male,1499.0,2025-09-20,1873.75,folded,8
+386a154aea977bba2c4d806663ee8709,WES Formals Black Checkered Slim-Fit Mid-Rise Trousers,male,1699.0,2025-09-19,2123.75,folded,4
+05bd41bb9c12d6bf9e49a5459820ef2a,Deadpool & Wolverine Hoodie,male,899.0,2025-09-18,1123.75,folded,5
+4d4a0d3b5a49926f840daf4c193d3275,WES Casuals Dark Brown Solid Relaxed-Fit Cotton T-Shirt,male,499.0,2025-09-17,623.75,folded,6
+fb4345f732cadfdb7f5fd0cd021766ee,Imagination Is Real Oversized T-shirt (fb4345f7),male,649.0,2025-09-16,811.25,folded,7
+2eb3a64fbbc40228a05cebdd80a033f5,ETA Sage Embroidered Relaxed-Fit Cotton Shirt,male,1299.0,2025-09-15,1623.75,folded,8
+35fab77b2dad593f4873004bc1b67246,Nuoflexx Off-White Text Relaxed-Fit Cotton-Blend T-Shirt,male,999.0,2025-09-14,1248.75,folded,4
+5afa1b043bdc5d336ab25e3497d5e23f,Nuon Light Brown Relaxed-Fit Mid-Rise Corduroy Trousers,male,1699.0,2025-09-13,2123.75,folded,5
+7619ce4fc325fdeb13cc5b8a83ae2f6a,Blue Solid Cotton Flax Slim Pants (7619ce4f),male,1099.0,2025-09-23,1373.75,folded,6
+014d7a280b62f9189e289b5f94bc1f62,Stitch Heavyweight Hoodie (014d7a28),male,1699.0,2025-09-22,2123.75,folded,7
+b7e2433078c05ba7aafa4aa555a35bf3,Men's Lavender Kurta Jacket Set with Cream Pyjama,male,5313.0,2025-09-21,6641.25,folded,8
+c55e89df9ebd44533784eb77230b03b7,Men's Aqua Cotton Blend Kurta,male,1179.0,2025-09-20,1473.75,folded,4
+ef8cdeea712a4ecf336d88480a3a3719,White And Blue Checker Cotton Blend Kurta (ef8cdeea),male,1340.0,2025-09-19,1675.0,folded,5
+07e9092db9146f95b0fe4627a314d1ad,Travis Scott Faded Effect Heavyweight Sweatshirt (07e9092d),male,1199.0,2025-09-18,1498.75,folded,6
+2789bd920d5d408d4fe8d9043cc54961,Light Purple Printed kurta (2789bd92),male,600.0,2025-09-17,750.0,folded,7
+9bbc4c090a7b897486cbd7ed70c7c3d0,ETA Indigo Striped Printed Relaxed-Fit Cotton-Blend Shirt,male,1299.0,2025-09-16,1623.75,folded,8
+d181747668e7ca9c080ae42121713087,ETA Navy Relaxed-Fit Cotton Shirt,male,1299.0,2025-09-15,1623.75,folded,4
+46f1b4e2781f7f3add2ea4ce13374205,Men's Beige Jacquard Sherwani Pyjama Dupatta Set,male,5684.0,2025-09-14,7105.0,folded,5
+282f5306788bb9be1f28d8e566893880,Men's Plus Size Green Viscose Blend Kurta,male,989.0,2025-09-13,1236.25,folded,6
+055db84f01281858ae5e2887b0f924f9,Men's Maroon Rayon Kurta with Cream Flare Pant,male,2065.0,2025-09-23,2581.25,folded,7
+1815bda390dbbf7568f87ac143eaebf5,Ecru Straight kurta (1815bda3),male,1040.0,2025-09-22,1300.0,folded,8
+36098134bc5e0ba7c393b1120466b88b,Sky Scrapper Oversized T-shirt,male,599.0,2025-09-21,748.75,folded,4
+5483e9f0e5e9281805d683df7acd9b2d,Men's Black Kurta with Cream Pyjama,male,2089.0,2025-09-20,2611.25,folded,5
+5a0bddeb8d140cdcac04c19f06d90766,SOLEPLAY Beige Perforated Boots,male,1999.0,2025-09-19,2498.75,folded,6
+6e70a18c0fb0e3aa9195a4b8029a8b2f,"Men's Cream Viscose Kurta, Pant And Dupatta Set",male,3399.0,2025-09-18,4248.75,folded,7
+93e1932b62213fb6fa46793a2585c80c,Light Green and Yellow Panelled Kurta with Bead work (93e1932b),male,1980.0,2025-09-17,2475.0,folded,8
+6e8fa0344e2eedc623e42f4476e85e0a,WES Formals Brown Pinstripe Slim-Fit Cotton Shirt,male,1299.0,2025-09-16,1623.75,folded,4
+b0ed64847855abf5b0ad23f3347b9de6,Ascot Rust Relaxed-Fit Linen Shirt,male,2599.0,2025-09-15,3248.75,folded,5
+64cf5ed42c912afe096f071cdd5159dc,Men's Cream Cotton Kurta (64cf5ed4),male,1199.0,2025-09-14,1498.75,folded,6
+af0e20107ebc7eb3d853fb0dbd8a3f12,Ascot Dark Brown Striped Relaxed-Fit Linen Shirt,male,2599.0,2025-09-13,3248.75,folded,7
+2f0c0fbbbd3835108cbe7a8abb190a5d,Plus Men's Maroon Zari Weaved Nehru Jacket With Kurta Dhoti Set,male,3109.0,2025-09-23,3886.25,folded,8
+3542770235b7667b4a3cccfc0680dd8e,Olive Distressed Men's Wide Jeans,male,2099.0,2025-09-22,2623.75,folded,4
+4d590bdee9b042984795827eb501a285,WES Casuals Navy Slim-Fit Cotton T-Shirt (4d590bde),male,499.0,2025-09-21,623.75,folded,5
+efb20f88e22e5a3cc3a6e0786955c6c7,Marvel Assemble Oversized T-shirt,male,799.0,2025-09-20,998.75,folded,6
+10721c448304515796e8fcf917bb6056,Star Wars Hoodie (10721c44),male,999.0,2025-09-19,1248.75,folded,7
+8857c9c3d2079864de5c1d253cd5d456,Men's Green Digital Print Kurta with Cream Satin Palazzo,male,2499.0,2025-09-18,3123.75,folded,8
+72e3fe9b7a4ad5fc9e720afe3ae76b68,Nuon Off-White Printed Relaxed-Fit Cotton T-Shirt (72e3fe9b),male,799.0,2025-09-17,998.75,folded,4
+8a71bbb6864e9bb9e5a8f4c461ae128f,"Men's Black Silk Blend Sherwani,Kurta And Patiala Set",male,5871.0,2025-09-16,7338.75,folded,5
+c07daeb4faa74d8b581a538df7be1dfe,WES Casuals Off-White Striped Relaxed-Fit Cotton-Blend Shirt,male,1499.0,2025-09-15,1873.75,folded,6
+fb3840b4e4685febea3d9d735a39b00b,Men's Plus Size Maroon Silk Blend Ethnic Shirt (fb3840b4),male,551.0,2025-09-14,688.75,folded,7
+04c1555920be3b596384e5046d3cd849,Homeboys Faded Blue Oversized T-shirt,male,599.0,2025-09-13,748.75,folded,8
+0fcdf96764e36e58c4fabfc39268242f,Men's Plus Size Grey Silk Blend Kurta,male,629.0,2025-09-23,786.25,folded,4
+333bd1bad3697af2830029006f5ea192,WES Casuals Light Blue Striped Relaxed-Fit Cotton-Blend Shirt,male,1499.0,2025-09-22,1873.75,folded,5
+3b73aae1ce3e8b453dac420d115ce112,ETA Beige Nature-Inspired Printed Relaxed-Fit Shirt,male,1499.0,2025-09-21,1873.75,folded,6
+3ef484e1aa3a9295a9c37602406f23f8,Men's Plus Size Pink Floral Print Silk Blend Nehru Jacket,male,969.0,2025-09-20,1211.25,folded,7
+dfa2d976bdb1fb035762239cdf0f36f5,Men's Purple Silk Blend Jodhpuri Pyjama Set (dfa2d976),male,4139.0,2025-09-19,5173.75,folded,8

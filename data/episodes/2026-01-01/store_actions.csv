@@ -1,0 +1,13 @@
+action_id,description,goal,customer_satisfaction_delta,cost_inr,recurring_cost_inr,daily_sales_capacity_delta
+1,Trend window and display reset,Convert current social-trend SKUs using existing display and hanger space,1,9000,0,10
+2,Checkout queue and POS speed upgrade,Reduce lost sales when sales capacity is the bottleneck,3,65000,400,28
+3,Part-time fitting room stylist rota,Lift conversion on premium outfits during high traffic periods,4,32000,1200,16
+4,Targeted creator reel for fresh arrivals,Create a short demand pulse for newly ordered trend stock,2,45000,0,12
+5,Markdown rail for aging inventory,Clear stale stock and release cash while accepting a small brand penalty,-1,7000,0,8
+6,Premium hanger and signage bay,Improve presentation for high-margin apparel without adding heavy labour,1,38000,150,10
+7,Same-day local delivery partnership,Support high-volume online demand after cash and stock depth are strong,4,85000,2200,22
+8,Loyalty and referral wallet,Improve repeat purchase satisfaction with modest throughput impact,3,28000,900,4
+9,Festival bundle merchandising,Push coordinated ethnic sets when social posts show festive outfit demand,2,18000,0,14
+10,Demand sensing and buying dashboard,Make replenishment planning faster for trend spikes across the 90 day run,1,24000,300,6
+11,Weekend cashier and packing staff,Add immediate throughput for busy windows at a real daily labour cost,0,12000,1600,32
+12,Customer returns and alteration desk,Reduce friction on fit-sensitive products and protect satisfaction,5,70000,1300,8
