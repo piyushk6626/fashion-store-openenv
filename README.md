@@ -195,11 +195,11 @@ The workflow is:
 4. Run long-horizon rollouts across 30 decision windows.
 5. Compare models using reward, bank balance, inventory value, satisfaction, and profit.
 
-The reported training setup uses Tinker for SFT warmup and long-horizon RL
-experiments. PyTorch enters through the training stack and Tinker cookbook
-dependencies. Unsloth is part of the broader open-model fine-tuning workflow for
-efficient SFT experiments, while this repo stays focused on the OpenEnv
-environment, data, runner, and evaluation scripts.
+The reported training setup uses Tinker for the completed SFT warmup; the real
+long-horizon RL run is proposed next. PyTorch enters through the training stack
+and Tinker cookbook dependencies. Unsloth is part of the broader open-model
+fine-tuning workflow for efficient SFT experiments, while this repo stays
+focused on the OpenEnv environment, data, runner, and evaluation scripts.
 
 Training details live here:
 [superlong_horizon_training](https://github.com/piyushk6626/superlong_horizon_training).
@@ -215,10 +215,9 @@ matters: whether performance holds over time.
   <img src="image/avg_inventory_value_by_step.svg" alt="Average inventory value by step" width="32%" />
 </p>
 
-In the reported runs, the long-horizon trained variant improves mean ending
-profit from about 555k to 775k while keeping the strongest final-step average
-reward among the trained models. The useful signal is not one lucky decision.
-It is whether cash, inventory, and reward stay healthy across the full horizon.
+The SFT results are real; the RL gain from about 555k to 775k mean ending profit
+is the proposed next step. The useful signal is not one lucky decision. It is
+whether cash, inventory, and reward stay healthy across the full horizon.
 
 The raw product-demand plot is also kept because it shows why the environment is
 hard: different products peak at different times, and many curves are noisy.
